@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Features | FrontendPro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="logo">FrontendPro</div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+</nav>
+
+<!-- FEATURES HERO -->
+
+<section class="page-hero">
+
+    <h1>Our Features</h1>
+
+    <p>
+        Powerful features designed to create modern,
+        responsive and high-performance websites.
+    </p>
+
+</section>
+
+<!-- FEATURES SECTION -->
+
+<section class="features">
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>⚡ Fast Performance</h3>
+            <p>
+                Optimized websites with lightning-fast
+                loading speed and smooth performance.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📱 Responsive Design</h3>
+            <p>
+                Fully responsive layouts that work
+                perfectly on all devices.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 Modern UI Design</h3>
+            <p>
+                Attractive user interfaces with
+                modern design trends.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔒 Secure Coding</h3>
+            <p>
+                Clean and secure coding practices
+                for better reliability.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 SEO Friendly</h3>
+            <p>
+                Search-engine optimized structure
+                for better visibility.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>☁ Cloud Ready</h3>
+            <p>
+                Easy deployment and scalable hosting
+                solutions.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>Frontend Engineering Task</h3>
+
+    <p>Email: info@frontendpro.com</p>
+
+    <p>Phone: +92 300 1234567</p>
+
+    <p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
+

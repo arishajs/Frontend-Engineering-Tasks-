@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | FrontendPro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="logo">FrontendPro</div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+</nav>
+
+<!-- PAGE HERO -->
+
+<section class="page-hero">
+
+    <h1>Our Services</h1>
+
+    <p>
+        We provide modern web solutions to help businesses
+        grow online with professional and responsive websites.
+    </p>
+
+</section>
+
+<!-- SERVICES SECTION -->
+
+<section class="services">
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>🌐 Website Development</h3>
+            <p>
+                Professional and responsive websites designed
+                for businesses, startups and personal brands.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 UI / UX Design</h3>
+            <p>
+                Modern and user-friendly designs that improve
+                customer experience and engagement.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📱 Responsive Design</h3>
+            <p>
+                Websites optimized for desktop, tablet and
+                mobile devices.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Frontend Development</h3>
+            <p>
+                Clean HTML, CSS and JavaScript solutions
+                with fast performance.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 SEO Optimization</h3>
+            <p>
+                Improve visibility and ranking on search
+                engines through best practices.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔧 Website Maintenance</h3>
+            <p>
+                Regular updates, bug fixing and technical
+                support for your website.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="contact">
+
+    <h2>Ready To Start Your Project?</h2>
+
+    <p style="margin-bottom:20px;">
+        Contact our team today and let's build something amazing.
+    </p>
+
+    <a href="contact.html" class="btn">
+        Contact Us
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>Frontend Engineering Task</h3>
+
+    <p>Email: info@frontendpro.com</p>
+
+    <p>Phone: +92 300 1234567</p>
+
+    <p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
+
